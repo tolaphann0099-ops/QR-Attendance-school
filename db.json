@@ -1,0 +1,216 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin user",
+      "role": "admin",
+      "username": "admin",
+      "password": "password"
+    },
+    {
+      "id": "t1",
+      "name": "Sok Mean",
+      "role": "teacher",
+      "username": "teacher1",
+      "password": "password"
+    },
+    {
+      "id": "t2",
+      "name": "Chan Rith",
+      "role": "teacher",
+      "username": "teacher2",
+      "password": "password"
+    },
+    {
+      "id": "t1781538714825",
+      "name": "user1",
+      "username": "user1",
+      "password": "123",
+      "specialty": "M",
+      "role": "teacher"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "ehguea89i",
+      "teacherId": "t1",
+      "teacherName": "Sok Mean",
+      "date": "2026-05-20",
+      "time": "23:11:16",
+      "type": "clock_in",
+      "status": "late",
+      "latitude": 12.463467,
+      "longitude": 107.184141,
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+    },
+    {
+      "id": "uff5ukknk",
+      "teacherId": "t1",
+      "teacherName": "Sok Mean",
+      "date": "2026-05-28",
+      "time": "09:35:43",
+      "type": "clock_out",
+      "status": "invalid_location",
+      "latitude": 12.269337000000002,
+      "longitude": 105.656288,
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+    },
+    {
+      "id": "58bn96ck2",
+      "teacherId": "t2",
+      "teacherName": "Chan Rith",
+      "date": "2026-05-28",
+      "time": "10:07:24",
+      "type": "clock_in",
+      "status": "invalid_location",
+      "latitude": 12.269337000000002,
+      "longitude": 105.656288,
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0"
+    },
+    {
+      "id": "5ndel63s6",
+      "teacherId": "t2",
+      "teacherName": "Chan Rith",
+      "date": "2026-05-28",
+      "time": "10:20:48",
+      "type": "clock_in",
+      "status": "on_time",
+      "latitude": 12.269337000000002,
+      "longitude": 105.656288,
+      "deviceInfo": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "4hm9bw3mb",
+      "type": "success",
+      "title": "Leave request approved",
+      "message": "Sok Mean's sick leave on 2026-06-18 has been approved.",
+      "channel": "system",
+      "createdAt": "2026-06-16T13:00:39.579Z"
+    },
+    {
+      "id": "h0cln2oz3",
+      "type": "success",
+      "title": "Chan Rith clocked in",
+      "message": "Attendance recorded as on time at 10:20:48.",
+      "channel": "system",
+      "createdAt": "2026-05-28T03:20:48.924Z"
+    },
+    {
+      "id": "k2421paeu",
+      "type": "error",
+      "title": "Chan Rith clocked in",
+      "message": "Attendance recorded as invalid location at 10:07:24.",
+      "channel": "system",
+      "createdAt": "2026-05-28T03:07:24.297Z"
+    },
+    {
+      "id": "lte5x4pft",
+      "type": "error",
+      "title": "Sok Mean clocked out",
+      "message": "Attendance recorded as invalid location at 09:35:43.",
+      "channel": "system",
+      "createdAt": "2026-05-28T02:35:43.795Z"
+    }
+  ],
+  "qrSessions": [
+    {
+      "id": "a257nxjij",
+      "code": "QR_GLOBAL_BUSROB",
+      "date": "2026-06-16",
+      "active": false
+    },
+    {
+      "id": "4gq9dz2bh",
+      "code": "QR_GLOBAL_IOA0SK",
+      "date": "2026-06-16",
+      "active": true
+    }
+  ],
+  "leaves": [
+    {
+      "id": "9oh026w51",
+      "teacherId": "t1",
+      "teacherName": "Sok Mean",
+      "date": "2026-06-18",
+      "type": "sick",
+      "reason": "ឈឺ",
+      "status": "approved",
+      "createdAt": "2026-06-16T12:47:14.703Z"
+    },
+    {
+      "id": "2p6bnxs1t",
+      "teacherId": "t1",
+      "teacherName": "Sok Mean",
+      "date": "2026-06-19",
+      "type": "personal",
+      "reason": "មានធុរៈ",
+      "status": "approved",
+      "createdAt": "2026-06-16T13:03:56.214Z"
+    }
+  ],
+  "schedules": [
+    {
+      "id": "s1",
+      "teacherId": "t1",
+      "subject": "Mathematics",
+      "className": "Grade 10A",
+      "startTime": "08:00",
+      "endTime": "09:30",
+      "day": "Monday"
+    },
+    {
+      "id": "s2",
+      "teacherId": "t1",
+      "subject": "Physics",
+      "className": "Grade 11B",
+      "startTime": "10:00",
+      "endTime": "11:30",
+      "day": "Monday"
+    },
+    {
+      "id": "s3",
+      "teacherId": "t1",
+      "subject": "Calculus",
+      "className": "Grade 12A",
+      "startTime": "13:00",
+      "endTime": "14:30",
+      "day": "Monday"
+    },
+    {
+      "id": "s4",
+      "teacherId": "t2",
+      "subject": "History",
+      "className": "Grade 9C",
+      "startTime": "13:00",
+      "endTime": "14:30",
+      "day": "Monday"
+    },
+    {
+      "id": "s5",
+      "teacherId": "t2",
+      "subject": "Geography",
+      "className": "Grade 10B",
+      "startTime": "15:00",
+      "endTime": "16:00",
+      "day": "Monday"
+    }
+  ],
+  "settings": {
+    "schoolLat": 12.466382,
+    "schoolLng": 107.181845,
+    "maxDistanceKm": 0.5,
+    "globalQrDurationMinutes": 120,
+    "schoolName": "",
+    "schoolAddress": "",
+    "schoolPhone": "",
+    "schoolEmail": "",
+    "morningStart": "07:00",
+    "morningEnd": "11:30",
+    "afternoonStart": "13:00",
+    "afternoonEnd": "17:00",
+    "showLunarDates": true,
+    "showSolarDates": true
+  }
+}

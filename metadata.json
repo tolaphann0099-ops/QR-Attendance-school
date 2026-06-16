@@ -1,0 +1,6 @@
+{
+  "name": "Teacher Attendance Control",
+  "description": "Smart web-based platform for automating teacher attendance tracking with QR codes and GPS validation.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
